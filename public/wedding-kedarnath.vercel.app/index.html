@@ -290,6 +290,7 @@
         display: flex;
         flex-direction: column;
         align-items: center;
+        justify-content: center;
         text-align: center;
         padding: 0 calc(var(--u) * 14px) calc(var(--u) * 12px);
         gap: calc(var(--u) * 2px);
@@ -313,38 +314,6 @@
       .kd-ev-place {
         color: #5b6b7f;
         font-size: calc(var(--u) * 12px);
-      }
-      .kd-ev-dress {
-        margin-top: auto;
-        display: flex;
-        align-items: center;
-        gap: calc(var(--u) * 8px);
-        text-align: left;
-        font-size: calc(var(--u) * 11.5px);
-        line-height: 1.25;
-      }
-      .kd-ev-dress b {
-        display: block;
-        font-weight: 500;
-      }
-      .kd-ev-dress i {
-        display: block;
-        font-style: normal;
-        color: #5b6b7f;
-      }
-      .kd-swatch {
-        flex: none;
-        width: calc(var(--u) * 24px);
-        height: calc(var(--u) * 24px);
-        border-radius: 50%;
-        border: 2px solid #fff;
-        box-shadow: 0 0 0 1px rgba(27, 36, 64, 0.28);
-      }
-      .kd-ev-actions {
-        margin-top: calc(var(--u) * 8px);
-        display: flex;
-        align-items: center;
-        gap: calc(var(--u) * 10px);
       }
       .kd-pill {
         display: inline-flex;
@@ -849,18 +818,6 @@
         font: 400 clamp(12.5px, 2.9cqw, 17px) / 1.4 "Jost";
         color: #dce8f3;
       }
-      .kd-recv-dress {
-        margin: 6px 0 0;
-        font: 400 clamp(11.5px, 2.5cqw, 14px) "Jost";
-        color: #dce8f3;
-      }
-      .kd-recv-dress span {
-        color: #f2b544;
-        letter-spacing: 0.12em;
-        text-transform: uppercase;
-        font-size: 0.85em;
-        margin-right: 6px;
-      }
 
       /* ---------- closing ---------- */
       .kd-close {
@@ -976,7 +933,7 @@
       }
       .site-foot {
         text-align: center;
-        padding: 24px 16px calc(96px + env(safe-area-inset-bottom));
+        padding: 12px 16px calc(24px + env(safe-area-inset-bottom));
         background: transparent;
         border: 0;
         text-wrap: balance;
@@ -1076,6 +1033,17 @@
         },
         functions: [
           {
+            id: "engagement",
+            title: "Engagement",
+            day: "Saturday",
+            dateLabel: "30th January 2027",
+            time: "11:00 AM Onwards",
+            startISO: "2027-01-30T11:00:00+05:30",
+            endISO: "2027-01-30T13:00:00+05:30",
+            place: "Tulsi Vihar Marriage Garden",
+            motif: "marigold",
+          },
+          {
             id: "mehendi",
             title: "Mehendi",
             day: "Wednesday",
@@ -1084,9 +1052,6 @@
             startISO: "2027-01-20T16:00:00+05:30",
             endISO: "2027-01-20T20:00:00+05:30",
             place: "Amer, Jaipur, Rajasthan",
-            dress: "Wear soft green",
-            colorName: "Sage green",
-            color: "#7FB89A",
             motif: "henna",
           },
           {
@@ -1098,9 +1063,6 @@
             startISO: "2027-01-21T10:00:00+05:30",
             endISO: "2027-01-21T13:00:00+05:30",
             place: "Amer, Jaipur, Rajasthan",
-            dress: "Wear yellow",
-            colorName: "Marigold yellow",
-            color: "#F2B544",
             motif: "marigold",
           },
           {
@@ -1112,9 +1074,6 @@
             startISO: "2027-01-21T19:00:00+05:30",
             endISO: "2027-01-21T23:00:00+05:30",
             place: "Amer, Jaipur, Rajasthan",
-            dress: "Indo-western, jewel tones",
-            colorName: "Twilight indigo",
-            color: "#5B63B0",
             motif: "music",
           },
           {
@@ -1126,9 +1085,6 @@
             startISO: "2027-01-22T17:00:00+05:30",
             endISO: "2027-01-22T19:30:00+05:30",
             place: "Amer, Jaipur, Rajasthan",
-            dress: "Festive, red and gold",
-            colorName: "Kumkum red",
-            color: "#B8402F",
             motif: "lamps",
           },
           {
@@ -1140,9 +1096,6 @@
             startISO: "2027-01-22T20:00:00+05:30",
             endISO: "2027-01-23T00:00:00+05:30",
             place: "Amer, Jaipur, Rajasthan",
-            dress: "Traditional, ivory and saffron",
-            colorName: "Saffron",
-            color: "#E09A3E",
             motif: "fire",
           },
           {
@@ -1154,8 +1107,6 @@
             startISO: "2027-01-23T19:00:00+05:30",
             endISO: "2027-01-23T23:30:00+05:30",
             place: "Amer, Jaipur, Rajasthan",
-            colorName: "Midnight blue",
-            color: "#1D2740",
             motif: "peak",
           },
         ],
@@ -1235,7 +1186,7 @@
           {
             label: "Mehendi & Haldi",
             coordinates: [26.9854865, 75.8513454],
-            landmark: "Amer Fort",
+            landmark: "Tulsi Vihar Marriage Garden",
             address: "Amer Fort, Devisinghpura, Amer, Jaipur, Rajasthan 302001",
             mapsLink:
               "https://www.google.com/maps/place/Amer+Fort/@26.9854865,75.8513454,17z",
@@ -8537,6 +8488,64 @@
         ],
       };
     </script>
+<style>
+  /* keep the bottom of the artwork; only the plain top is trimmed */
+  img[src$="loc-c.webp"], img[src$="loc-d.webp"] { object-position: 50% 100% !important; }
+</style>
+<script>
+/* Closes the gaps left by the removed story carousel and couple photo. */
+(function () {
+  var cuts = {
+    // [from, to] heights removed from each layout; fullHeight is the original page height
+    phone:   { fullHeight: 6378,  bands: [[3021, 3507], [4035, 4263], [4790, 5750]] },
+    tablet:  { fullHeight: 9559,  bands: [[5450, 6161], [6731, 7095], [7640, 8490]] },
+    desktop: { fullHeight: 12166, bands: [[6509, 7220], [7850, 8710], [9343, 10300]] }
+  };
+  Object.keys(cuts).forEach(function (key) {
+    var layout = window.__LAYOUTS[key], bands = cuts[key].bands;
+    function move(y) {
+      return bands.reduce(function (out, b) {
+        return out - Math.max(0, Math.min(y, b[1]) - b[0]);
+      }, y);
+    }
+    function walk(n, oldTop, newTop) {
+      // keep the reception card above the location section background
+      if (n.n === "Grand Reception") n.z = 5;
+      // fill the full width even though the page is now shorter
+      if (n.src === "loc-d.webp") n.of = "cover";
+      var y = oldTop, ny = newTop;
+      if (n.b) {
+        y = oldTop + n.b[1];
+        ny = move(y);
+        var h = n.b[3];
+        var spans = bands.some(function (b) { return y <= b[0] && y + h >= b[1]; });
+        n.b = [n.b[0], ny - newTop, n.b[2], spans ? move(y + h) - ny : h];
+      }
+      // remove "Things to Know", the RSVP form and the extra divider
+      // desktop: remember the divider before "Things to Know" is removed
+      var divider, dividerX;
+      if (key === "desktop" && n.n === "Location & Countdown BG") {
+        (n.k || []).forEach(function (t) {
+          if (t.n !== "Things to Know") return;
+          (t.k || []).forEach(function (o) {
+            if (o.n === "Ornament Top") { divider = o; dividerX = t.b[0] + o.b[0]; }
+          });
+        });
+      }
+      if (n.k) n.k = n.k.filter(function (c) { return ["Things to Know", "RSVP Form", "Ornament Bottom"].indexOf(c.n) < 0; });
+      (n.k || []).forEach(function (c) { walk(c, y, ny); });
+      // place the divider between the map and the countdown (7850 = its height on the new page)
+      if (divider) {
+        divider.b = [dividerX, 7850 - ny, divider.b[2], divider.b[3]];
+        n.k.push(divider);
+      }
+    }
+    walk(layout.root, 0, 0);
+    layout.stage.h = layout.root.b[3] = move(cuts[key].fullHeight);
+  });
+})();
+</script>
+
     <script></script>
     <script>
       /* Wedding-card layer engine (plain JavaScript port of the reference effects).
@@ -10310,12 +10319,20 @@
             btnWrap.appendChild(b);
             return b;
           });
+          btnWrap.style.display = "none"; // venue tabs removed
+          if (desktop) {
+            panel.style.flex = "none";
+            // center the address details and the copy button
+            panel.style.flexDirection = "column";
+            panel.style.alignItems = "center";
+            panel.style.textAlign = "center";
+          }
           if (desktop) {
             var col = h(
               "div",
               {
                 style:
-                  "flex:1 1 50%;display:flex;flex-direction:column;gap:16px;min-width:0",
+                  "flex:1 1 50%;display:flex;flex-direction:column;justify-content:center;gap:16px;min-width:0",
               },
               [panel, btnWrap],
             );
@@ -10798,8 +10815,6 @@
           e.style.height = "calc(var(--u) * 46px)";
           return e;
         }
-        var calBtnSvg =
-          '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M8 3v4M16 3v4M3 10h18"/></svg>';
         COMPS.eventCarousel = function (n, el) {
           var fns = W.functions;
           var car = Carousel3D(el, {
@@ -10839,69 +10854,13 @@
                   h(
                     "p",
                     { class: P + "-ev-line " + P + "-ev-day" },
-                    f.day + " \u00b7 " + f.dateLabel,
+                    [f.day, f.dateLabel].filter(Boolean).join(" \u00b7 "),
                   ),
                   h("p", { class: P + "-ev-line" }, f.time),
                   h("p", { class: P + "-ev-line " + P + "-ev-place" }, f.place),
-                  f.dress
-                    ? h("div", { class: P + "-ev-dress" }, [
-                        h("span", {
-                          class: P + "-swatch",
-                          "aria-hidden": "true",
-                          style: "background:" + f.color,
-                        }),
-                        h("span", {}, [
-                          h("b", {}, f.dress),
-                          h("i", {}, f.colorName),
-                        ]),
-                      ])
-                    : null,
-                  h("div", { class: P + "-ev-actions", "data-nodrag": "" }, [
-                    (function () {
-                      var b = h("button", {
-                        type: "button",
-                        class: P + "-pill",
-                        html: calBtnSvg + " Add to calendar",
-                      });
-                      b.addEventListener("click", function () {
-                        downloadIcs(
-                          [
-                            {
-                              uid: slug(
-                                W.couple.groom.name +
-                                  "-" +
-                                  W.couple.bride.name +
-                                  "-" +
-                                  f.id,
-                              ),
-                              title:
-                                f.title +
-                                ": " +
-                                W.couple.groom.name +
-                                " weds " +
-                                W.couple.bride.name,
-                              startISO: f.startISO,
-                              endISO: f.endISO,
-                              location:
-                                W.wedding.venueName + ", " + W.wedding.address,
-                              description: f.dress
-                                ? "Dress code: " + f.dress
-                                : "",
-                            },
-                          ],
-                          f.id + ".ics",
-                        );
-                      });
-                      return b;
-                    })(),
-                  ]),
                 ]),
               ]);
               return art;
-            },
-            onCardSize: function (i, w, h2, active) {
-              var b = el.querySelectorAll("." + P + "-ev-actions button")[i];
-              if (b) b.tabIndex = active ? 0 : -1;
             },
           });
         };
