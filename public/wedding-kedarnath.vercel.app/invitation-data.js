@@ -135,14 +135,6 @@ window.__URL = function (p) {
           volume: 0.45,
         },
         ambience: { windVolume: 0.07 },
-        info: {
-          weather:
-            "It may be cool in the evenings, so please bring a warm shawl or jacket",
-          staff:
-            "Please contact the family for recommended accommodation near the wedding venue",
-          parking:
-            "Valet parking for all our guests will be available at the venue",
-        },
         pageTitle: "Rishi weds Rashika | A Himalayan Winter Wedding",
         hashtag: "#RishiWedsRashika",
         flagText: "हर हर महादेव",
@@ -151,36 +143,11 @@ window.__URL = function (p) {
           "Between the stone walls and the mantras, two families are about to become one. With grateful hearts and bright smiles, we invite you to walk this path with us. Your blessings, your laughter and your warmth will make our day glow. Come share the lamps, the music and the feast, and help us turn a winter evening into a memory we will carry for a lifetime!",
         venues: [
           {
-            label: "Mehendi & Haldi",
+            label: "Wedding venue",
             coordinates: [23.8339716, 80.4141122],
             landmark: "Tulsi Vihar Marriage Garden",
             address: "Tulsi Marriage Garden, Dubey Colony, Katni, Madhya Pradesh 483501",
-            mapsLink:
-              "https://www.google.com/maps/search/?api=1&query=23.8339716,80.4141122",
-          },
-          {
-            label: "Sangeet & Baraat",
-            coordinates: [23.8339716, 80.4141122],
-            landmark: "Tulsi Vihar Marriage Garden",
-            address: "Tulsi Marriage Garden, Dubey Colony, Katni, Madhya Pradesh 483501",
-            mapsLink:
-              "https://www.google.com/maps/search/?api=1&query=23.8339716,80.4141122",
-          },
-          {
-            label: "Vivah",
-            coordinates: [23.8339716, 80.4141122],
-            landmark: "Tulsi Vihar Marriage Garden",
-            address: "Tulsi Marriage Garden, Dubey Colony, Katni, Madhya Pradesh 483501",
-            mapsLink:
-              "https://www.google.com/maps/search/?api=1&query=23.8339716,80.4141122",
-          },
-          {
-            label: "Reception",
-            coordinates: [23.8339716, 80.4141122],
-            landmark: "Tulsi Vihar Marriage Garden",
-            address: "Tulsi Marriage Garden, Dubey Colony, Katni, Madhya Pradesh 483501",
-            mapsLink:
-              "https://www.google.com/maps/search/?api=1&query=23.8339716,80.4141122",
+            mapsLink: "https://share.google/Wh814jgpCjU7MLlER",
           },
         ],
       };
@@ -5331,4 +5298,3 @@ window.__URL = function (p) {
           "600 20px 'Noto Serif Devanagari'",
         ],
       };
-
