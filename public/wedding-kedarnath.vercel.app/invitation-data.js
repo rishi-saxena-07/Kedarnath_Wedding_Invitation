@@ -137,9 +137,9 @@ window.__URL = function (p) {
         ambience: { windVolume: 0.07 },
         info: {
           weather:
-            "It will be cool and clear, around 9 degrees in the evenings at the fort, so please bring a warm shawl or jacket",
+            "It may be cool in the evenings, so please bring a warm shawl or jacket",
           staff:
-            "We recommend the nearby hotel called Amer Haveli Residency near the venue for the staff members",
+            "Please contact the family for recommended accommodation near the wedding venue",
           parking:
             "Valet parking for all our guests will be available at the venue",
         },
@@ -152,35 +152,35 @@ window.__URL = function (p) {
         venues: [
           {
             label: "Mehendi & Haldi",
-            coordinates: [26.9854865, 75.8513454],
+            coordinates: [23.8339716, 80.4141122],
             landmark: "Tulsi Vihar Marriage Garden",
-            address: "Amer Fort, Devisinghpura, Amer, Jaipur, Rajasthan 302001",
+            address: "Tulsi Marriage Garden, Dubey Colony, Katni, Madhya Pradesh 483501",
             mapsLink:
-              "https://www.google.com/maps/place/Amer+Fort/@26.9854865,75.8513454,17z",
+              "https://www.google.com/maps/search/?api=1&query=23.8339716,80.4141122",
           },
           {
             label: "Sangeet & Baraat",
-            coordinates: [26.9535, 75.8458],
-            landmark: "Jal Mahal",
-            address: "Jal Mahal, Amer Road, Jaipur, Rajasthan 302002",
+            coordinates: [23.8339716, 80.4141122],
+            landmark: "Tulsi Vihar Marriage Garden",
+            address: "Tulsi Marriage Garden, Dubey Colony, Katni, Madhya Pradesh 483501",
             mapsLink:
-              "https://www.google.com/maps/place/Jal+Mahal/@26.9535,75.8458,17z",
+              "https://www.google.com/maps/search/?api=1&query=23.8339716,80.4141122",
           },
           {
             label: "Vivah",
-            coordinates: [26.9854865, 75.8513454],
-            landmark: "Amer Fort",
-            address: "Amer Fort, Amer, Jaipur",
+            coordinates: [23.8339716, 80.4141122],
+            landmark: "Tulsi Vihar Marriage Garden",
+            address: "Tulsi Marriage Garden, Dubey Colony, Katni, Madhya Pradesh 483501",
             mapsLink:
-              "https://www.google.com/maps/place/Amer+Fort/@26.9854865,75.8513454,17z",
+              "https://www.google.com/maps/search/?api=1&query=23.8339716,80.4141122",
           },
           {
             label: "Reception",
-            coordinates: [26.9258, 75.8237],
-            landmark: "City Palace",
-            address: "City Palace, Jaipur, Rajasthan 302002",
+            coordinates: [23.8339716, 80.4141122],
+            landmark: "Tulsi Vihar Marriage Garden",
+            address: "Tulsi Marriage Garden, Dubey Colony, Katni, Madhya Pradesh 483501",
             mapsLink:
-              "https://www.google.com/maps/place/City+Palace,+Jaipur/@26.9258,75.8237,17z",
+              "https://www.google.com/maps/search/?api=1&query=23.8339716,80.4141122",
           },
         ],
       };
