@@ -1,8 +1,16 @@
 # Rishi and Rashika's Wedding Invitation
 
-This is a React/Vite app that hosts the downloaded wedding invitation and its local assets.
-Keeping the original invitation together under `public/wedding-kedarnath.vercel.app`
-preserves its custom animations, responsive layouts, and interactive features.
+This is a React/Vite app that hosts the wedding invitation and its local assets.
+
+The React shell is split into small components under `src/components/`. The invitation
+presentation is kept under `public/wedding-kedarnath.vercel.app`, with its HTML,
+CSS, JavaScript, images, and audio separated into dedicated files.
+
+The invitation JavaScript is grouped by responsibility:
+
+- `invitation-data.js` contains invitation content and responsive layout data.
+- `invitation-layout.js` adjusts layout dimensions and removes closed sections.
+- `invitation-engine.js` contains rendering, components, interactions, and effects.
 
 ## Run locally
 
